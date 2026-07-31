@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shafah%20Tasfia&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Ethical%20Hacking%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=220&section=header&text=Shafah%20Tasfia&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Ethical%20Hacking%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F5D4,FF61D8,7C4DFF&center=true&vCenter=true&multiline=true&width=700&height=90&lines=Full+Stack+Developer+%F0%9F%92%BB;Ethical+Hacking+%26+CTFs+%F0%9F%94%90;CSE+%40+RUET+%F0%9F%8E%93;Always+Building+Something+New+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=0077FF,9D4EDD,00C896&center=true&vCenter=true&multiline=true&width=700&height=90&lines=Full+Stack+Developer+%F0%9F%92%BB;Ethical+Hacking+%26+CTFs+%F0%9F%94%90;CSE+%40+RUET+%F0%9F%8E%93;Always+Building+Something+New+%E2%9A%A1" alt="Typing SVG" />
 
 <br/>
 
-[![Email](https://img.shields.io/badge/EMAIL-shafahtasfia5071%40gmail.com-FF61D8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:shafahtasfia5071@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-shafah555-00F5D4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/shafah555)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-shafah--tasfia-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/shafah-tasfia)
+[![Email](https://img.shields.io/badge/EMAIL-shafahtasfia5071%40gmail.com-0077FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1128)](mailto:shafahtasfia5071@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-shafah555-00C896?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1128)](https://github.com/shafah555)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-shafah--tasfia-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1128)](https://www.linkedin.com/in/shafah-tasfia)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=3&section=header" width="100%"/>
 
 ## 🖤 About Me
 
@@ -29,7 +29,7 @@
 - 🚀 Completed a **Full Stack Development Internship at CodeAlpha** — shipped real, working products  <br/>
 - 🌱 Always learning: new frameworks, secure coding practices, and side projects that scratch an itch  <br/>
 </b>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=3&section=header" width="100%"/>
 
 ## ⚙️ Tech Stack
 
@@ -53,7 +53,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=3&section=header" width="100%"/>
 
 ## 📌 Featured Projects
 
@@ -72,35 +72,35 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=3&section=header" width="100%"/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shafah555&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F5D4&icon_color=FF61D8&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shafah555&theme=radical&hide_border=true&background=0D1117&ring=00F5D4&fire=FF61D8&currStreakLabel=00F5D4" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=shafah555&show_icons=true&theme=radical&hide_border=true&bg_color=000000&title_color=0077FF&icon_color=9D4EDD&text_color=ffffff" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shafah555&theme=radical&hide_border=true&background=000000&ring=0077FF&fire=00C896&currStreakLabel=9D4EDD" width="48%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shafah555&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F5D4&line=FF61D8&point=ffffff" width="97%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shafah555&theme=react-dark&hide_border=true&bg_color=000000&color=0077FF&line=9D4EDD&point=ffffff" width="97%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shafah555&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F5D4&text_color=c9d1d9" width="45%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shafah555&layout=compact&theme=radical&hide_border=true&bg_color=000000&title_color=00C896&text_color=ffffff" width="45%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=3&section=header" width="100%"/>
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafah-tasfia)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shafah555)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shafahtasfia5071@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a1128?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafah-tasfia)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shafah555)
+[![Gmail](https://img.shields.io/badge/Gmail-00C896?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shafahtasfia5071@gmail.com)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=shafah555&color=00F5D4&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=shafah555&color=0077FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:0a1128,50:0077FF,75:9D4EDD,100:00C896&height=150&section=footer" width="100%"/>
