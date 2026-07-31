@@ -18,12 +18,9 @@
 
 <div align="center">
 
-![Name](https://img.shields.io/badge/👤_NAME-Shafah_Tasfia-00F5D4?style=for-the-badge&labelColor=1a1a2e)
-![Role](https://img.shields.io/badge/🎓_ROLE-3rd_Year_CSE_@_RUET-FF61D8?style=for-the-badge&labelColor=1a1a2e)
-![Focus](https://img.shields.io/badge/⚙️_FOCUS-Full_Stack_%26_Cybersecurity-7C4DFF?style=for-the-badge&labelColor=1a1a2e)
-![Building](https://img.shields.io/badge/🚀_BUILDING-Real--world_Projects-00F5D4?style=for-the-badge&labelColor=1a1a2e)
-![Exploring](https://img.shields.io/badge/🌱_EXPLORING-New_Frameworks_%26_CTFs-FF61D8?style=for-the-badge&labelColor=1a1a2e)
-![Uptime](https://img.shields.io/badge/⚡_UPTIME-24%2F7-7C4DFF?style=for-the-badge&labelColor=1a1a2e)
+<div align="center">
+<img src="assets/terminal.svg" width="100%"/>
+</div>
 
 </div>
 - 🎓 3rd-year **CSE** student at **Rajshahi University of Engineering and Technology (RUET)**
