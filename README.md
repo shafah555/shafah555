@@ -16,15 +16,16 @@
 
 ## 🖤 About Me
 
-```yaml
-name: Shafah Tasfia
-role: 3rd Year CSE Student @ RUET
-focus: Full Stack Development & Cybersecurity
-currently_building: Real-world projects that solve real problems
-currently_exploring: New frameworks, security practices, CTF challenges
-fun_fact: Uptime status → 24/7 ⚡
-```
+<div align="center">
 
+![Name](https://img.shields.io/badge/👤_NAME-Shafah_Tasfia-00F5D4?style=for-the-badge&labelColor=1a1a2e)
+![Role](https://img.shields.io/badge/🎓_ROLE-3rd_Year_CSE_@_RUET-FF61D8?style=for-the-badge&labelColor=1a1a2e)
+![Focus](https://img.shields.io/badge/⚙️_FOCUS-Full_Stack_%26_Cybersecurity-7C4DFF?style=for-the-badge&labelColor=1a1a2e)
+![Building](https://img.shields.io/badge/🚀_BUILDING-Real--world_Projects-00F5D4?style=for-the-badge&labelColor=1a1a2e)
+![Exploring](https://img.shields.io/badge/🌱_EXPLORING-New_Frameworks_%26_CTFs-FF61D8?style=for-the-badge&labelColor=1a1a2e)
+![Uptime](https://img.shields.io/badge/⚡_UPTIME-24%2F7-7C4DFF?style=for-the-badge&labelColor=1a1a2e)
+
+</div>
 - 🎓 3rd-year **CSE** student at **Rajshahi University of Engineering and Technology (RUET)**
 - 💻 Aspiring **Full Stack Developer** with a strong pull toward **ethical hacking** & cybersecurity
 - 🚀 Completed a **Full Stack Development Internship at CodeAlpha** — shipped real, working products
