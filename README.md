@@ -1,127 +1,107 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:1a1a2e&height=180&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shafah%20Tasfia&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Ethical%20Hacking%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=00FFCC&center=true&vCenter=true&width=700&lines=Shafah+Tasfia;Full+Stack+Developer;Ethical+Hacking+Enthusiast;CSE+%40+RUET" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F5D4,FF61D8,7C4DFF&center=true&vCenter=true&multiline=true&width=700&height=90&lines=Full+Stack+Developer+%F0%9F%92%BB;Ethical+Hacking+%26+CTFs+%F0%9F%94%90;CSE+%40+RUET+%F0%9F%8E%93;Always+Building+Something+New+%E2%9A%A1" alt="Typing SVG" />
+
+<br/>
+
+[![Email](https://img.shields.io/badge/EMAIL-shafahtasfia5071%40gmail.com-FF61D8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:shafahtasfia5071@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-shafah555-00F5D4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/shafah555)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-shafah--tasfia-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/shafah-tasfia)
 
 </div>
 
-<table align="center">
-<tr><td>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
 
-```bash
-shafah@ruet:~$ whoami
-Shafah Tasfia — 3rd Year CSE @ RUET
+## 🖤 About Me
 
-shafah@ruet:~$ cat status.txt
-Building full-stack apps
-Exploring cybersecurity & CTFs
-Status: 24/7 uptime ⚡
+```yaml
+name: Shafah Tasfia
+role: 3rd Year CSE Student @ RUET
+focus: Full Stack Development & Cybersecurity
+currently_building: Real-world projects that solve real problems
+currently_exploring: New frameworks, security practices, CTF challenges
+fun_fact: Uptime status → 24/7 ⚡
 ```
 
-</td></tr>
-</table>
+- 🎓 3rd-year **CSE** student at **Rajshahi University of Engineering and Technology (RUET)**
+- 💻 Aspiring **Full Stack Developer** with a strong pull toward **ethical hacking** & cybersecurity
+- 🚀 Completed a **Full Stack Development Internship at CodeAlpha** — shipped real, working products
+- 🌱 Always learning: new frameworks, secure coding practices, and side projects that scratch an itch
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+
+## ⚙️ Tech Stack
 
 <div align="center">
-
-[![Email](https://img.shields.io/badge/EMAIL-shafahtasfia5071@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00ffcc&labelColor=000000)](mailto:shafahtasfia5071@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-shafah555-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/shafah555)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-shafah--tasfia-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=000000)](https://www.linkedin.com/in/shafah-tasfia)
-
-</div>
-
----
-
-### 🖤 About Me
-
-- 🎓 3rd-year CSE student at **Rajshahi University of Engineering and Technology (RUET)**
-- 💻 Aspiring **Full Stack Developer** with a strong interest in **ethical hacking** & cybersecurity
-- 🚀 Completed a **Full Stack Development Internship at CodeAlpha**, shipping real-world projects
-- 🌱 Currently exploring new frameworks, security practices, and building projects that solve real problems
-
-
----
-
-### ⚙️ Tech Stack
 
 **Languages**
-
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00ffcc)
-![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00ffcc)
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00ffcc)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ffcc)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6)
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript&theme=dark" />
 
 **Frontend**
-
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Tailwind](https://img.shields.io/badge/TailwindCSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,bootstrap,html,css&theme=dark" />
 
 **Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=777BB4)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Firebase](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,mysql,postgresql,mongodb,firebase&theme=dark" />
 
 **Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Postman](https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624)
-
----
-
-### 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🛒 [CodeAlpha E-commerce](https://github.com/shafah555/CodeAlpha_E-commerce-neondb.git) | Full-stack e-commerce platform — Next.js, NeonDB (PostgreSQL/Prisma), SSLCommerz payments, admin panel |
-| 🌿 [CodeAlpha Kholapata](https://github.com/shafah555/CodeAlpha_kholapata-n.git) | Full-stack social media app — React, Node/Express, JWT auth, feeds, messaging |
-| 🎥 [Realtime Communication](https://github.com/shafah555/CodeAlpha_Realtime-Communication.git) | WebRTC video calls, screen sharing, encrypted chat & whiteboard |
-| 📚 [Tutorium](https://github.com/shafah555/Tutorium.git) | Online tutoring/learning platform for students & tutors |
-| 🚀 [Space Explorer](https://github.com/shafah555/Space-Explorer.git) | Interactive web app for exploring space data & imagery |
-| 📱 [Knowledge Store](https://github.com/shafah555/knowledge_store.git) | Flutter app for organizing study notes |
-| 📝 [Daily Report](https://github.com/shafah555/daily_report.git) | Flutter app for daily task/activity reporting |
-| 📖 [Library Management System](https://github.com/shafah555/Library-Management-System-.git) | Book issue/return, member records, CRUD-based inventory |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shafah555&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00ffcc&icon_color=00ffcc&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shafah555&theme=dark&hide_border=true&background=0D1117&ring=00FFCC&fire=00FFCC&currStreakLabel=00FFCC" width="48%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shafah555&theme=react-dark&hide_border=true&bg_color=0D1117&color=00ffcc&line=00ffcc&point=ffffff" width="97%"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,netlify,linux&theme=dark" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
 
-### 🌐 Connect With Me
+## 📌 Featured Projects
+
+<div align="center">
+
+| 🚀 Project | 💡 Description |
+|:---|:---|
+| 🛒 **[CodeAlpha E-commerce](https://github.com/shafah555/CodeAlpha_E-commerce-neondb.git)** | Full-stack e-commerce platform — Next.js, NeonDB (PostgreSQL/Prisma), SSLCommerz payments, admin panel |
+| 🌿 **[CodeAlpha Kholapata](https://github.com/shafah555/CodeAlpha_kholapata-n.git)** | Full-stack social media app — React, Node/Express, JWT auth, feeds, messaging |
+| 🎥 **[Realtime Communication](https://github.com/shafah555/CodeAlpha_Realtime-Communication.git)** | WebRTC video calls, screen sharing, encrypted chat & whiteboard |
+| 📚 **[Tutorium](https://github.com/shafah555/Tutorium.git)** | Online tutoring/learning platform for students & tutors |
+| 🌌 **[Space Explorer](https://github.com/shafah555/Space-Explorer.git)** | Interactive web app for exploring space data & imagery |
+| 📱 **[Knowledge Store](https://github.com/shafah555/knowledge_store.git)** | Flutter app for organizing study notes |
+| 📝 **[Daily Report](https://github.com/shafah555/daily_report.git)** | Flutter app for daily task/activity reporting |
+| 📖 **[Library Management System](https://github.com/shafah555/Library-Management-System-.git)** | Book issue/return, member records, CRUD-based inventory |
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=shafah555&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F5D4&icon_color=FF61D8&text_color=c9d1d9" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shafah555&theme=radical&hide_border=true&background=0D1117&ring=00F5D4&fire=FF61D8&currStreakLabel=00F5D4" width="48%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shafah555&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F5D4&line=FF61D8&point=ffffff" width="97%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shafah555&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00F5D4&text_color=c9d1d9" width="45%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
+
+## 🌐 Connect With Me
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafah-tasfia)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shafah555)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shafah555)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shafahtasfia5071@gmail.com)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=shafah555&color=00F5D4&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:000000&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" width="100%"/>
