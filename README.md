@@ -1,15 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a2e&height=200&section=header&text=Shafah%20Tasfia&fontSize=42&fontColor=00ffcc&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%26%20Engineering%20Student%20|%20Aspiring%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:1a1a2e&height=180&section=header" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=00FFCC&center=true&vCenter=true&width=700&lines=Shafah+Tasfia;Full+Stack+Developer;Ethical+Hacking+Enthusiast;CSE+%40+RUET" alt="Typing SVG" />
 
 </div>
 
+<table align="center">
+<tr><td>
+
+```bash
+shafah@ruet:~$ whoami
+Shafah Tasfia — 3rd Year CSE @ RUET
+
+shafah@ruet:~$ cat status.txt
+Building full-stack apps
+Exploring cybersecurity & CTFs
+Status: 24/7 uptime ⚡
 ```
-> whoami
-Shafah Tasfia
-3rd Year CSE @ RUET  ·  Full Stack Developer  ·  Ethical Hacking Enthusiast
-Building full-stack apps · Exploring cybersecurity & CTFs · 24/7 uptime
-```
+
+</td></tr>
+</table>
 
 <div align="center">
 
