@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F5D4,FF61D8,7C4DFF&center=true&vCenter=true&multiline=true&width=700&height=90&lines=Full+Stack+Developer+%F0%9F%92%BB;Ethical+Hacking+%26+CTFs+%F0%9F%94%90;CSE+%40+RUET+%F0%9F%8E%93;Always+Building+Something+New+%E2%9A%A1" alt="Typing SVG" />
 
 <br/>
-<br/><br/><br/>
+
 [![Email](https://img.shields.io/badge/EMAIL-shafahtasfia5071%40gmail.com-FF61D8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:shafahtasfia5071@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-shafah555-00F5D4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/shafah555)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-shafah--tasfia-7C4DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/shafah-tasfia)
