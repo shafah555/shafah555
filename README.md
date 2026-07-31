@@ -23,10 +23,10 @@
 </div>
 
 </div>
-- 🎓 3rd-year **CSE** student at **Rajshahi University of Engineering and Technology (RUET)**
-- 💻 Aspiring **Full Stack Developer** with a strong pull toward **ethical hacking** & cybersecurity
-- 🚀 Completed a **Full Stack Development Internship at CodeAlpha** — shipped real, working products
-- 🌱 Always learning: new frameworks, secure coding practices, and side projects that scratch an itch
+- 🎓 3rd-year **CSE** student at **Rajshahi University of Engineering and Technology (RUET)**     <br/>
+- 💻 Aspiring **Full Stack Developer** with a strong pull toward **ethical hacking** & cybersecurity  <br/>
+- 🚀 Completed a **Full Stack Development Internship at CodeAlpha** — shipped real, working products  <br/>
+- 🌱 Always learning: new frameworks, secure coding practices, and side projects that scratch an itch  <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
 
